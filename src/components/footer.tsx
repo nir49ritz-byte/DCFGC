@@ -23,7 +23,7 @@ export function Footer() {
         <div className="xl:grid xl:grid-cols-3 xl:gap-8">
           <div className="space-y-8">
             <Link href="/" className="flex items-center space-x-2">
-                <Logo className="h-8 w-8" />
+                <Logo className="h-12 w-auto" />
                 <span className="font-bold text-xl font-headline">Dubai City Frisbee Golf Club</span>
             </Link>
             <p className="text-sm text-muted-foreground">

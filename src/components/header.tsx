@@ -42,7 +42,7 @@ export function Header() {
       <div className="container flex h-16 items-center">
         <div className="mr-4 flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
-            <Logo className="h-8 w-8" />
+            <Logo className="h-10 w-auto" />
             <span className="hidden font-bold sm:inline-block font-headline">
               Dubai Disc Golf
             </span>
@@ -66,7 +66,7 @@ export function Header() {
             <SheetContent side="left">
               <div className="flex flex-col space-y-4 p-4">
                 <Link href="/" className="mb-4 flex items-center space-x-2">
-                  <Logo className="h-8 w-8" />
+                  <Logo className="h-10 w-auto" />
                   <span className="font-bold font-headline">Dubai Disc Golf</span>
                 </Link>
                 {navLinks.map((link) => (
