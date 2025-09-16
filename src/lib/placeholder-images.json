@@ -1,3 +1,118 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "event-1",
+      "description": "Frisbee flying over a course at Zabeel Park",
+      "imageUrl": "https://picsum.photos/seed/event1/600/400",
+      "imageHint": "frisbee golf"
+    },
+    {
+      "id": "event-2",
+      "description": "Players at Creek Park frisbee golf course",
+      "imageUrl": "https://picsum.photos/seed/event2/600/400",
+      "imageHint": "disc golf park"
+    },
+    {
+      "id": "event-3",
+      "description": "Sunset at Kite Beach with a frisbee basket",
+      "imageUrl": "https://picsum.photos/seed/event3/600/400",
+      "imageHint": "beach sunset"
+    },
+    {
+      "id": "event-4",
+      "description": "A group of people playing frisbee golf",
+      "imageUrl": "https://picsum.photos/seed/event4/600/400",
+      "imageHint": "people playing"
+    },
+    {
+      "id": "sponsor-logo-1",
+      "description": "Placeholder for sponsor logo 1",
+      "imageUrl": "https://picsum.photos/seed/sponsor1/200/100",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "sponsor-logo-2",
+      "description": "Placeholder for sponsor logo 2",
+      "imageUrl": "https://picsum.photos/seed/sponsor2/200/100",
+      "imageHint": "brand logo"
+    },
+    {
+      "id": "sponsor-logo-3",
+      "description": "Placeholder for sponsor logo 3",
+      "imageUrl": "https://picsum.photos/seed/sponsor3/200/100",
+      "imageHint": "business logo"
+    },
+    {
+      "id": "sponsor-logo-4",
+      "description": "Placeholder for sponsor logo 4",
+      "imageUrl": "https://picsum.photos/seed/sponsor4/200/100",
+      "imageHint": "tech logo"
+    },
+    {
+      "id": "sponsor-logo-5",
+      "description": "Placeholder for sponsor logo 5",
+      "imageUrl": "https://picsum.photos/seed/sponsor5/200/100",
+      "imageHint": "startup logo"
+    },
+    {
+      "id": "past-event-1",
+      "description": "Winners of a past tournament",
+      "imageUrl": "https://picsum.photos/seed/pastevent1/500/500",
+      "imageHint": "winners podium"
+    },
+    {
+      "id": "past-event-2",
+      "description": "A player making a long putt",
+      "imageUrl": "https://picsum.photos/seed/pastevent2/500/500",
+      "imageHint": "sports action"
+    },
+    {
+      "id": "past-event-3",
+      "description": "Community BBQ after a game",
+      "imageUrl": "https://picsum.photos/seed/pastevent3/500/500",
+      "imageHint": "community gathering"
+    },
+    {
+      "id": "past-event-4",
+      "description": "Kids learning to play frisbee golf",
+      "imageUrl": "https://picsum.photos/seed/pastevent4/500/500",
+      "imageHint": "kids playing"
+    },
+    {
+      "id": "past-event-5",
+      "description": "Aerial view of a frisbee golf course in Dubai",
+      "imageUrl": "https://picsum.photos/seed/pastevent5/500/500",
+      "imageHint": "aerial view park"
+    },
+    {
+      "id": "past-event-6",
+      "description": "Close up of a frisbee in the basket chains",
+      "imageUrl": "https://picsum.photos/seed/pastevent6/500/500",
+      "imageHint": "disc golf basket"
+    },
+    {
+      "id": "about-zabeel",
+      "description": "Mini map of Zabeel Park",
+      "imageUrl": "https://picsum.photos/seed/zabeelmap/400/300",
+      "imageHint": "park map"
+    },
+    {
+      "id": "about-creek",
+      "description": "Mini map of Creek Park",
+      "imageUrl": "https://picsum.photos/seed/creekmap/400/300",
+      "imageHint": "city map"
+    },
+    {
+      "id": "about-kite",
+      "description": "Mini map of Kite Beach",
+      "imageUrl": "https://picsum.photos/seed/kitemap/400/300",
+      "imageHint": "beach map"
+    },
+    {
+      "id": "event-banner",
+      "description": "Wide banner image of a beautiful frisbee golf course",
+      "imageUrl": "https://picsum.photos/seed/eventbanner/1200/400",
+      "imageHint": "golf course landscape"
+    }
+  ]
 }
