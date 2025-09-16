@@ -15,7 +15,6 @@ const navLinks = [
   { href: '/sponsors', label: 'Sponsors' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
-  { href: '/organizer/generate-summary', label: 'Organizer Tool' },
 ];
 
 export function Header() {
